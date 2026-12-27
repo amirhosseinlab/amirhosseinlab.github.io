@@ -11,8 +11,8 @@ import { profile } from '@/data/profile'
     aria-labelledby="headline"
   >
     <div class="motion-safe:animate-enter-page">
-      <div class="flex items-center gap-3.5 text-greeting before:h-px before:w-10 before:bg-current before:content-['']">
-        سلام من {{ profile.name  }} هستم
+      <div class="flex items-center gap-1 text-greeting before:h-px before:w-10 before:bg-current before:content-['']">
+        سلام من <h1 class="text-greeting font-medium">{{ profile.name  }}</h1>هستم
       </div>
       <h2
         id="headline"
